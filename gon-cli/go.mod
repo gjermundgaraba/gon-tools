@@ -1,6 +1,6 @@
 module github.com/gjermundgaraba/gon
 
-go 1.19
+go 1.24
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.6
@@ -120,7 +120,7 @@ require (
 	github.com/jsternberg/zap-logfmt v1.3.0 // indirect
 	github.com/juju/fslock v0.0.0-20160525022230-4d5c94c67b4b // indirect
 	github.com/kballard/go-shellquote v0.0.0-20180428030007-95032a82bc51 // indirect
-	github.com/klauspost/compress v1.15.11 // indirect
+	github.com/klauspost/compress v1.18.7 // indirect
 	github.com/lib/pq v1.10.6 // indirect
 	github.com/libp2p/go-buffer-pool v0.1.0 // indirect
 	github.com/magiconair/properties v1.8.6 // indirect
